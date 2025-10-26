@@ -33,3 +33,20 @@ docs/* | Dokümantasyon veya wiki güncellemeleri. | Documentation ekibi
 <!--EndFragment-->
 </body>
 </html>
+
+
+          +-------------+
+          |   main      | ← release / hotfix merge
+          +-------------+
+                  ↑
+                  |
+          +-------------+
+          |   develop   | ← feature merge
+          +-------------+
+           ↑     ↑     ↑
+     +----------+----------+
+     | feature/* | fix/*    |
+     +----------------------+
+
+
+
