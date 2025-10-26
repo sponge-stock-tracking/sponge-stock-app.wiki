@@ -294,4 +294,3 @@ Kod bilmeyen bile 🎯
 **→ Bu rehber tüm ekip tarafından mutlaka okunmalıdır.**
 
 Hoş geldin!
-Hadi güzel bir yazılım geliştirip birlikte başarıyla teslim edelim 🚀
