@@ -50,10 +50,11 @@ Kodu kopyala
 
 ---
 
-## 🔗 İlgili Dökümanlar
-- [Proje Yönetim Yapısı](../Proje-Yönetim-Yapısı)
-- [Repo Oluşturma ve İlk Commit](../Repo-Oluşturma-ve-İlk-Commit)
-- [Sprint Planı & Yol Haritası](../Sprint-Planı-&-Yol-Haritası)
+## 🔗 İlgili Alt Sayfalar
+- [🧱 Organizasyon Kurulumu](./Organizasyon-Kurulumu)
+- [🏗️ Repo Kurulumu ve Workflow Standartları](./Repo-Kurulumu-ve-Workflow-Standartları)
+- [📊 Sprint ve Issue Yönetimi](./Sprint-ve-Issue-Yönetimi)
+
 
 ---
 
